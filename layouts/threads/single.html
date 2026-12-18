@@ -13,12 +13,12 @@
   </div>
 
   <div class="post-list">
-    {{ range .Params.posts }}
+    {{ range $index, $post := .Params.posts }}
       <article class="post-card">
-        {{ with .text }}
+        {{ with $post.text }}
           <p class="post-text">{{ . | htmlEscape | replaceRE `(https?://[^\s<]+)` `<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>` | safeHTML }}</p>
         {{ end }}
-        {{ with .images }}
+        {{ with $post.images }}
           <div class="post-images">
             {{ range . }}
               <img class="post-image" src="{{ .path | relURL }}" alt="{{ .alt }}" loading="lazy" data-lightbox="true" />
@@ -26,10 +26,12 @@
           </div>
         {{ end }}
         <div class="post-links">
-          {{ with .url }}
-            <a href="{{ . }}" target="_blank" rel="noopener noreferrer">Blueskyで見る</a>
+          {{ if eq $index 0 }}
+            {{ with $post.url }}
+              <a href="{{ . }}" target="_blank" rel="noopener noreferrer">Blueskyで見る</a>
+            {{ end }}
           {{ end }}
-          {{ with .quoteUrl }}
+          {{ with $post.quoteUrl }}
             <a href="{{ . }}" target="_blank" rel="noopener noreferrer">引用元を見る</a>
           {{ end }}
         </div>
