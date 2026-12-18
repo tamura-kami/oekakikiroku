@@ -4,7 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  <link rel="canonical" href="{{ .Permalink }}" />
+  <meta name="description" content="{{ if .IsHome }}Bluesky のお絵描き練習スレッドのアーカイブサイト{{ else }}{{ .Title }} - {{ .Site.Title }}{{ end }}" />
+  <meta property="og:title" content="{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}" />
+  <meta property="og:type" content="{{ if .IsHome }}website{{ else }}article{{ end }}" />
+  <meta property="og:url" content="{{ .Permalink }}" />
+  {{ with .Params.representativeImage }}
+  <meta property="og:image" content="{{ .path | absURL }}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  {{ end }}
   <link rel="stylesheet" href="{{ "css/styles.css" | relURL }}" />
+  <meta name="google-site-verification" content="cZPHfzzSIV8ZFPkWH0DArBxWrk-Ulb5g_1572IGYSy8" />
 </head>
 <body>
   <header class="site-header">

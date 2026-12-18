@@ -2,6 +2,7 @@ baseURL = "https://tamura-kami.github.io/oekakikiroku/"
 languageCode = "ja"
 title = "おえかききろく"
 timeZone = "Asia/Tokyo"
+enableRobotsTXT = true
 
 [taxonomies]
   tag = "tags"
