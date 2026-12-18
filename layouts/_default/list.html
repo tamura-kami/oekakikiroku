@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <div class="thread-grid">
+    {{ range .Pages.ByDate.Reverse }}
+      <article class="thread-card">
+        {{ with .Params.representativeImage }}
+        <a href="{{ $.RelPermalink }}">
+          <img class="thread-thumb" src="{{ .path | relURL }}" alt="{{ .alt | default $.Title }}" loading="lazy" />
+        </a>
+        {{ end }}
+        <div class="thread-card-body">
+          <h2 class="thread-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+          <div class="thread-meta">{{ .Params.postCount }} 件の投稿</div>
+        </div>
+      </article>
+    {{ end }}
+  </div>
+{{ end }}

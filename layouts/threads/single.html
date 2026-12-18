@@ -1,0 +1,39 @@
+{{ define "main" }}
+  <a class="back-link" href="{{ "" | relURL }}">← 一覧へ戻る</a>
+
+  <div class="detail-header">
+    <h2>{{ .Title }}</h2>
+    {{ with .Params.tags }}
+    <div class="tag-list">
+      {{ range . }}
+        <a class="tag-chip" href="{{ printf "tags/%s/" (. | urlize) | relURL }}">#{{ . }}</a>
+      {{ end }}
+    </div>
+    {{ end }}
+  </div>
+
+  <div class="post-list">
+    {{ range .Params.posts }}
+      <article class="post-card">
+        {{ with .text }}
+          <p class="post-text">{{ . }}</p>
+        {{ end }}
+        {{ with .images }}
+          <div class="post-images">
+            {{ range . }}
+              <img class="post-image" src="{{ .path | relURL }}" alt="{{ .alt }}" loading="lazy" data-lightbox="true" />
+            {{ end }}
+          </div>
+        {{ end }}
+        <div class="post-links">
+          {{ with .url }}
+            <a href="{{ . }}" target="_blank" rel="noopener noreferrer">Blueskyで見る</a>
+          {{ end }}
+          {{ with .quoteUrl }}
+            <a href="{{ . }}" target="_blank" rel="noopener noreferrer">引用元を見る</a>
+          {{ end }}
+        </div>
+      </article>
+    {{ end }}
+  </div>
+{{ end }}

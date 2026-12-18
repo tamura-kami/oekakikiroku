@@ -1,0 +1,38 @@
+{{ define "main" }}
+  {{ with .Site.Taxonomies.tags }}
+  <section class="tag-bar" aria-label="タグ絞り込み">
+    <a class="tag-chip active" href="{{ "" | relURL }}">すべて</a>
+    {{ range $name, $taxonomy := . }}
+      <a class="tag-chip" href="{{ printf "tags/%s/" ($name | urlize) | relURL }}">#{{ $name }}</a>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ $threads := where .Site.RegularPages "Section" "threads" }}
+  {{ if eq (len $threads) 0 }}
+    <div class="empty-state">表示できる記録がありません。</div>
+  {{ else }}
+    <div class="thread-grid">
+      {{ range $threads.ByDate.Reverse }}
+        <article class="thread-card">
+          {{ with .Params.representativeImage }}
+          <a href="{{ $.RelPermalink }}">
+            <img class="thread-thumb" src="{{ .path | relURL }}" alt="{{ .alt | default $.Title }}" loading="lazy" />
+          </a>
+          {{ end }}
+          <div class="thread-card-body">
+            <h2 class="thread-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+            <div class="thread-meta">{{ .Params.postCount }} 件の投稿</div>
+            {{ with .Params.tags }}
+            <div class="tag-list">
+              {{ range . }}
+                <a class="tag-chip" href="{{ printf "tags/%s/" (. | urlize) | relURL }}">#{{ . }}</a>
+              {{ end }}
+            </div>
+            {{ end }}
+          </div>
+        </article>
+      {{ end }}
+    </div>
+  {{ end }}
+{{ end }}

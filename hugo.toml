@@ -1,0 +1,15 @@
+baseURL = "https://example.github.io/oekakimemo/"
+languageCode = "ja"
+title = "Drawing Log"
+timeZone = "Asia/Tokyo"
+
+[taxonomies]
+  tag = "tags"
+
+[module]
+  [[module.mounts]]
+    source = "assets/images"
+    target = "static/assets/images"
+  [[module.mounts]]
+    source = "static"
+    target = "static"

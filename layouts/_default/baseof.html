@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  <link rel="stylesheet" href="{{ "css/styles.css" | relURL }}" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="site-title"><a href="{{ "" | relURL }}">{{ .Site.Title }}</a></h1>
+      {{ with hugo.Data.archive.meta.lastSyncedAt }}
+      <p class="sync-status">最終同期: {{ time.AsTime . | time.Format "2006/01/02 15:04" }}</p>
+      {{ end }}
+    </div>
+  </header>
+
+  <main class="container">
+    {{ block "main" . }}{{ end }}
+  </main>
+
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="画像拡大表示">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="閉じる">×</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-alt" class="lightbox-alt"></p>
+  </div>
+
+  <script src="{{ "js/lightbox.js" | relURL }}"></script>
+</body>
+</html>
