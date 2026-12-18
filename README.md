@@ -57,9 +57,9 @@ EOF
 
 1. リポジトリの **Settings > Pages > Source** を **GitHub Actions** に設定します。
 2. **Settings > Secrets and variables > Actions** に以下の Secrets を登録します：
-   - `BSKY_ACTOR`: Bluesky のハンドルまたは DID
+   - `BSKY_ACTOR`: Bluesky のハンドルまたは DID（例: `hogehoge.bsky.social`）
    - `BSKY_TARGET_TAG`: 取得対象タグ（例: `おえかききろく`）
-   - `BSKY_TAG_BLACKLIST`: 記事のタグ一覧から除外するタグ（カンマ区切り、例: `おえかききろく`）
+   - `BSKY_TAG_BLACKLIST`: 記事のタグ一覧から除外するタグ（カンマ区切り、例: `BSKY_TAG_BLACKLIST=おえかききろく,タグ2,タグ3`）
 
 ## カスタマイズ
 
