@@ -142,9 +142,10 @@ body {
 .detail-header {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 16px;
-  margin-bottom: 16px;
+  border-bottom: none;
+  border-radius: 10px 10px 0 0;
+  padding: 20px 20px 16px;
+  margin-bottom: 0;
 }
 
 .detail-header h2 {
@@ -161,16 +162,21 @@ body {
 }
 
 .post-list {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 1px solid var(--border);
+  border-radius: 0 0 10px 10px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
 }
 
 .post-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 16px;
+  padding: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.post-card:last-child {
+  border-bottom: none;
 }
 
 .post-text {

@@ -82,6 +82,34 @@ def extract_tags_from_post(record: dict[str, Any]) -> list[str]:
     return tags
 
 
+def expand_facet_links(record: dict[str, Any]) -> str:
+    """Replace truncated link spans in record text with full URIs from facets."""
+    text = record.get("text", "") or ""
+    facets = record.get("facets") or []
+    if not text or not facets:
+        return text
+
+    raw = text.encode("utf-8")
+    replacements: list[tuple[int, int, bytes]] = []
+    for facet in facets:
+        idx = facet.get("index") or {}
+        start = idx.get("byteStart")
+        end = idx.get("byteEnd")
+        if not isinstance(start, int) or not isinstance(end, int) or start >= end:
+            continue
+        for feature in facet.get("features") or []:
+            if feature.get("$type") == "app.bsky.richtext.facet#link":
+                uri = feature.get("uri", "")
+                if uri:
+                    replacements.append((start, end, uri.encode("utf-8")))
+                    break
+
+    for start, end, uri_bytes in sorted(replacements, key=lambda r: r[0], reverse=True):
+        raw = raw[:start] + uri_bytes + raw[end:]
+
+    return raw.decode("utf-8", errors="replace")
+
+
 def extract_quote_url(post: dict[str, Any]) -> str | None:
     """Extract the quoted post URL if the post embeds a quote record."""
     record = post.get("record", {}) or {}
@@ -300,7 +328,7 @@ def sync_thread(
         new_post = {
             "uri": post_uri,
             "url": at_uri_to_bsky_url(post_uri, author_handle),
-            "text": record.get("text", "") or "",
+            "text": expand_facet_links(record),
             "createdAt": record.get("createdAt") or post.get("indexedAt") or "",
             "quoteUrl": extract_quote_url(post),
             "images": saved_images,

@@ -1,6 +1,6 @@
 baseURL = "https://example.github.io/oekakimemo/"
 languageCode = "ja"
-title = "Drawing Log"
+title = "おえかききろく"
 timeZone = "Asia/Tokyo"
 
 [taxonomies]
