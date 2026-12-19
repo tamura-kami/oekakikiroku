@@ -166,17 +166,14 @@ body {
   border: 1px solid var(--border);
   border-top: 1px solid var(--border);
   border-radius: 0 0 10px 10px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
+  gap: 24px;
 }
 
 .post-card {
-  padding: 20px;
-  border-bottom: 1px solid var(--border);
-}
-
-.post-card:last-child {
-  border-bottom: none;
+  padding: 0;
 }
 
 .post-text {
