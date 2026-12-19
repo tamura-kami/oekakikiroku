@@ -2,9 +2,131 @@
   "meta": {
     "schemaVersion": 1,
     "actor": "tmrkm.bsky.social",
-    "lastSyncedAt": "2026-12-18T22:14:54.588714Z"
+    "lastSyncedAt": "2026-12-19T20:57:47.796142Z"
   },
   "threads": [
+    {
+      "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n52e5kiw422q",
+      "rkey": "3n52e5kiw422q",
+      "createdAt": "2026-12-19T20:32:46.758Z",
+      "tags": [
+        "オイルパステル",
+        "アナログイラスト"
+      ],
+      "needsRetry": false,
+      "posts": [
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n52e5kiw422q",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n52e5kiw422q",
+          "text": "安物パステルさん、こういったスケッチ風の絵ならいけそう\nもう少し輪郭強調しても良さそう\n#おえかききろく #オイルパステル #アナログイラスト",
+          "createdAt": "2026-12-19T20:32:46.758Z",
+          "quoteUrl": null,
+          "images": [
+            {
+              "path": "assets/images/3n52e5kiw422q/3n52e5kiw422q_0.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n52bmupm722n",
+      "rkey": "3n52bmupm722n",
+      "createdAt": "2026-12-19T19:47:39.550Z",
+      "tags": [
+        "オイルパステル"
+      ],
+      "needsRetry": false,
+      "posts": [
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n52bmupm722n",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n52bmupm722n",
+          "text": "この安物パステルのコツは混色しない！\n\n#おえかききろく #オイルパステル",
+          "createdAt": "2026-12-19T19:47:39.550Z",
+          "quoteUrl": null,
+          "images": [
+            {
+              "path": "assets/images/3n52bmupm722n/3n52bmupm722n_0.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n4zypuszos2w",
+      "rkey": "3n4zypuszos2w",
+      "createdAt": "2026-12-19T17:08:16.651Z",
+      "tags": [
+        "オイルパステル"
+      ],
+      "needsRetry": false,
+      "posts": [
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n4zypuszos2w",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n4zypuszos2w",
+          "text": "まずは林檎から\n青色が全然混ざらなくてダマになるね\n#おえかききろく #オイルパステル",
+          "createdAt": "2026-12-19T17:08:16.651Z",
+          "quoteUrl": null,
+          "images": [
+            {
+              "path": "assets/images/3n4zypuszos2w/3n4zypuszos2w_0.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n523o4lrzs2p",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n523o4lrzs2p",
+          "text": "やっぱり硬いから紙の上で混色するのが間違いっぽい。難しいね。\nクレパスってどうなんだろう🤔",
+          "createdAt": "2026-12-19T18:00:58.924Z",
+          "quoteUrl": null,
+          "images": []
+        }
+      ]
+    },
+    {
+      "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n4yrrjlg5c2c",
+      "rkey": "3n4yrrjlg5c2c",
+      "createdAt": "2026-12-19T05:31:16.046Z",
+      "tags": [
+        "オイルパステル",
+        "アナログイラスト"
+      ],
+      "needsRetry": false,
+      "posts": [
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n4yrrjlg5c2c",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n4yrrjlg5c2c",
+          "text": "はじめてのオイルパステル\n安物は重ね塗りが難しいという噂を実際に体感した。\n硬いから上から強く塗ろうとすると下の色がはげちゃうんですね。\n苦肉の策として100均のまな板に擦り付けてから塗れば多少は塗れた。\n#おえかききろく #オイルパステル #アナログイラスト",
+          "createdAt": "2026-12-19T05:31:16.046Z",
+          "quoteUrl": null,
+          "images": [
+            {
+              "path": "assets/images/3n4yrrjlg5c2c/3n4yrrjlg5c2c_0.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n4yruc4p6k2c",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n4yruc4p6k2c",
+          "text": "続けられたらamazonにあるソフトオイルパステルというのを買ってみても良いかもしれない",
+          "createdAt": "2026-12-19T05:32:48.891Z",
+          "quoteUrl": null,
+          "images": []
+        },
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n4yrym7pf22c",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n4yrym7pf22c",
+          "text": "コレにあったライトな塗り方を模索してみるのも楽しいか？",
+          "createdAt": "2026-12-19T05:35:13.693Z",
+          "quoteUrl": null,
+          "images": []
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n4x6bfukek2y",
       "rkey": "3n4x6bfukek2y",
