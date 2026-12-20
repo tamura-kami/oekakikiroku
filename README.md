@@ -1,5 +1,3 @@
-# Drawing Log
-
 Bluesky の公開投稿（お絵描き練習スレッド）を自動取得し、Hugo で静的サイト化して GitHub Pages に公開する個人用・追記型アーカイブサイトです。
 
 ## 特徴
@@ -22,8 +20,8 @@ pip install -r requirements.txt
 
 ```bash
 BSKY_ACTOR="あなたのハンドル.bsky.social" \
-BSKY_TARGET_TAG="おえかききろく" \
-BSKY_TAG_BLACKLIST="おえかききろく" \
+BSKY_TARGET_TAG="archive" \
+BSKY_TAG_BLACKLIST="archive" \
 ./scripts/sync_and_generate.sh
 ```
 
@@ -58,8 +56,8 @@ EOF
 1. リポジトリの **Settings > Pages > Source** を **GitHub Actions** に設定します。
 2. **Settings > Secrets and variables > Actions** に以下の Secrets を登録します：
    - `BSKY_ACTOR`: Bluesky のハンドルまたは DID（例: `hogehoge.bsky.social`）
-   - `BSKY_TARGET_TAG`: 取得対象タグ（例: `おえかききろく`）
-   - `BSKY_TAG_BLACKLIST`: 記事のタグ一覧から除外するタグ（カンマ区切り、例: `BSKY_TAG_BLACKLIST=おえかききろく,タグ2,タグ3`）
+   - `BSKY_TARGET_TAG`: 取得対象タグ（例: `archive`）
+   - `BSKY_TAG_BLACKLIST`: 記事のタグ一覧から除外するタグ（カンマ区切り、例: `BSKY_TAG_BLACKLIST=archive,タグ2,タグ3`）
 
 ## カスタマイズ
 
