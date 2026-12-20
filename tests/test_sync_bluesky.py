@@ -186,6 +186,67 @@ class TestSyncBluesky(unittest.TestCase):
             backups = list(Path(tmp).glob("archive.json.bak.*"))
             self.assertEqual(len(backups), 1)
 
+    def test_discover_new_root_uris_from_self_reply(self) -> None:
+        feed_resp = {
+            "feed": [
+                {
+                    # Self-reply with target tag -> should pick root URI
+                    "post": {
+                        "uri": "at://did:plc:me/app.bsky.feed.post/reply1",
+                        "author": {"did": "did:plc:me"},
+                        "record": {
+                            "text": "タグ付け忘れ #おえかききろく",
+                            "createdAt": "2026-03-10T10:05:00Z",
+                            "reply": {
+                                "root": {"uri": "at://did:plc:me/app.bsky.feed.post/root1"},
+                                "parent": {"uri": "at://did:plc:me/app.bsky.feed.post/root1"},
+                            },
+                        },
+                    }
+                },
+                {
+                    # Reply to someone else with target tag -> should be excluded
+                    "post": {
+                        "uri": "at://did:plc:me/app.bsky.feed.post/reply_other",
+                        "author": {"did": "did:plc:me"},
+                        "record": {
+                            "text": "他人の投稿への返信 #おえかききろく",
+                            "createdAt": "2026-03-10T10:04:00Z",
+                            "reply": {
+                                "root": {"uri": "at://did:plc:other/app.bsky.feed.post/other_root"},
+                                "parent": {"uri": "at://did:plc:other/app.bsky.feed.post/other_root"},
+                            },
+                        },
+                    }
+                },
+                {
+                    # Self-reply to already-known root -> should not be added again
+                    "post": {
+                        "uri": "at://did:plc:me/app.bsky.feed.post/reply_known",
+                        "author": {"did": "did:plc:me"},
+                        "record": {
+                            "text": "既知ルートへの返信 #おえかききろく",
+                            "createdAt": "2026-03-10T10:03:00Z",
+                            "reply": {
+                                "root": {"uri": "at://did:plc:me/app.bsky.feed.post/known_root"},
+                                "parent": {"uri": "at://did:plc:me/app.bsky.feed.post/known_root"},
+                            },
+                        },
+                    }
+                },
+            ]
+        }
+        uris = discover_new_root_uris(
+            actor="me.bsky.social",
+            target_tag="おえかききろく",
+            known_uris={"at://did:plc:me/app.bsky.feed.post/known_root"},
+            last_synced_at=None,
+            buffer_minutes=10,
+            api_base="https://public.api.bsky.app/xrpc",
+            fetch_json=lambda _url: feed_resp,
+        )
+        self.assertEqual(uris, ["at://did:plc:me/app.bsky.feed.post/root1"])
+
 
 if __name__ == "__main__":
     unittest.main()

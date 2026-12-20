@@ -392,13 +392,25 @@ def discover_new_root_uris(
                     stop = True
                     break
 
-            # Exclude replies to others (only root posts start a new thread)
-            if record.get("reply"):
+            tags = extract_tags_from_post(record)
+            if norm_target not in tags:
                 continue
 
-            tags = extract_tags_from_post(record)
-            if norm_target in tags:
-                new_uris.append(uri)
+            reply = record.get("reply")
+            if reply:
+                root_uri = ((reply.get("root") or {}).get("uri") or "").strip()
+                if not root_uri:
+                    continue
+                author_did = (post.get("author") or {}).get("did") or ""
+                root_did, _, _ = parse_at_uri(root_uri)
+                if author_did and root_did != author_did:
+                    continue
+                target_uri = root_uri
+            else:
+                target_uri = uri
+
+            if target_uri not in known_uris and target_uri not in new_uris:
+                new_uris.append(target_uri)
 
         if stop:
             break
