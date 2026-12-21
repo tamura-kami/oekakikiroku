@@ -7,6 +7,16 @@ enableRobotsTXT = true
 [taxonomies]
   tag = "tags"
 
+[outputFormats]
+  [outputFormats.SITEMAPTXT]
+    mediaType = "text/plain"
+    baseName = "sitemap"
+    isPlainText = true
+    notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "SITEMAPTXT"]
+
 [module]
   [[module.mounts]]
     source = "assets/images"
