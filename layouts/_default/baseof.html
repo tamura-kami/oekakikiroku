@@ -30,6 +30,10 @@
     {{ block "main" . }}{{ end }}
   </main>
 
+  <footer class="site-footer container">
+    <p><a href="{{ "sitemap.html" | relURL }}">サイトマップ</a></p>
+  </footer>
+
   <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="画像拡大表示">
     <button id="lightbox-close" class="lightbox-close" type="button" aria-label="閉じる">×</button>
     <img id="lightbox-img" src="" alt="" />

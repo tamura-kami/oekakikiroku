@@ -1,0 +1,10 @@
+{{ define "main" }}
+<section class="sitemap-page">
+  <h2>{{ .Title }}</h2>
+  <ul>
+    {{- range .Site.RegularPages.ByDate.Reverse }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- end }}
+  </ul>
+</section>
+{{ end }}
