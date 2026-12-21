@@ -2,9 +2,46 @@
   "meta": {
     "schemaVersion": 1,
     "actor": "tmrkm.bsky.social",
-    "lastSyncedAt": "2026-12-20T21:12:15.829569Z"
+    "lastSyncedAt": "2026-12-21T01:26:33.512789Z"
   },
   "threads": [
+    {
+      "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n54yucdkoc27",
+      "rkey": "3n54yucdkoc27",
+      "createdAt": "2026-12-20T21:48:44.250Z",
+      "tags": [
+        "オイルパステル"
+      ],
+      "needsRetry": false,
+      "posts": [
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n54yucdkoc27",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n54yucdkoc27",
+          "text": "熱で溶かしてから塗ればセメント貼り付けたようにできるらしい\n#オイルパステル",
+          "createdAt": "2026-12-20T21:48:44.250Z",
+          "quoteUrl": null,
+          "images": [
+            {
+              "path": "assets/images/3n54yucdkoc27/3n54yucdkoc27_0.jpg",
+              "alt": ""
+            }
+          ]
+        },
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n54yx5kgxs27",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n54yx5kgxs27",
+          "text": "もりもり #おえかききろく",
+          "createdAt": "2026-12-20T21:50:19.906Z",
+          "quoteUrl": null,
+          "images": [
+            {
+              "path": "assets/images/3n54yucdkoc27/3n54yx5kgxs27_0.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n52jkj2iz22t",
       "rkey": "3n52jkj2iz22t",
@@ -34,6 +71,19 @@
           "createdAt": "2026-12-19T22:10:44.600Z",
           "quoteUrl": null,
           "images": []
+        },
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n54xpzxvrs2c",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n54xpzxvrs2c",
+          "text": "塗り残しが気になったので微修整\n#illustration",
+          "createdAt": "2026-12-20T21:28:27.517Z",
+          "quoteUrl": null,
+          "images": [
+            {
+              "path": "assets/images/3n52jkj2iz22t/3n54xpzxvrs2c_0.jpg",
+              "alt": ""
+            }
+          ]
         }
       ]
     },
