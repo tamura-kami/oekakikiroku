@@ -2,9 +2,33 @@
   "meta": {
     "schemaVersion": 1,
     "actor": "tmrkm.bsky.social",
-    "lastSyncedAt": "2026-12-24T22:34:40.304938Z"
+    "lastSyncedAt": "2026-12-25T22:33:32.540483Z"
   },
   "threads": [
+    {
+      "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n5jeoa2g5226",
+      "rkey": "3n5jeoa2g5226",
+      "createdAt": "2026-12-25T19:52:02.286Z",
+      "tags": [
+        "オイルパステル"
+      ],
+      "needsRetry": false,
+      "posts": [
+        {
+          "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n5jeoa2g5226",
+          "url": "https://bsky.app/profile/tmrkm.bsky.social/post/3n5jeoa2g5226",
+          "text": "スケッチ風なのにバカみたいに時間がかかった\nハイライト乗せれない\n細かい描写ができずトマトがうまく描けなかった\n\n#おえかききろく #オイルパステル",
+          "createdAt": "2026-12-25T19:52:02.286Z",
+          "quoteUrl": null,
+          "images": [
+            {
+              "path": "assets/images/3n5jeoa2g5226/3n5jeoa2g5226_0.jpg",
+              "alt": ""
+            }
+          ]
+        }
+      ]
+    },
     {
       "uri": "at://did:plc:cza4ny5epjukel6bgqfigho5/app.bsky.feed.post/3n54yucdkoc27",
       "rkey": "3n54yucdkoc27",
