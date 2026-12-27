@@ -30,7 +30,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install Python dependencies
-        run: pip install pillow
+        run: pip install -r requirements.txt
 
       - name: Run Bluesky sync
         env:
@@ -58,6 +58,8 @@ jobs:
           git push
 
       - name: Generate Hugo content
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/generate_hugo_content.py
 
       - name: Setup Hugo
