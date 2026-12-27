@@ -23,7 +23,6 @@
           {{ end }}
           <div class="thread-card-body">
             <h2 class="thread-card-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-            <div class="thread-meta">{{ .Params.postCount }} 件の投稿</div>
             {{ with .Params.tags }}
             <div class="tag-list">
               {{ range . }}
